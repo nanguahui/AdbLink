@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      本模块是旧式 Xposed 模块（assets/xposed_init + AndroidManifest 的 xposedscope）。
+      LSPosed 在 ModuleUtil.getScopeList() 里会把旧式模块的 android / system 互换，
+      所以这里写 android，LSPosed 管理器里才会推荐「系统框架（system）」。
+    -->
+    <string-array name="xposed_scope">
+        <item>android</item>
+    </string-array>
+</resources>

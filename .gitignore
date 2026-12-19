@@ -1,0 +1,37 @@
+# Gradle / build output
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# Signing materials (never commit)
+keystore/
+keystore.properties
+*.jks
+*.keystore
+
+# APK outputs
+*.apk
+
+# Logs and screenshots (may contain device info / adb keys)
+*.log
+log_*.txt
+lsposed_*.log
+_*.png
+_screen*.png
+_ui.xml
+
+# Local backups and temporary tools
+_backup_*/
+_icons_pkg/
+_libsu_probe/
+_rel_check/
+_aosp_AdbService.java
+_gen_icons.ps1
+_replace_icons.ps1
+
+# IDE
+.idea/
+*.iml
+captures/

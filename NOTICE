@@ -1,0 +1,28 @@
+Adb Link uses UI source adapted from SukiSU-Nova
+(https://github.com/SukiSU-Nova/SukiSU-Nova), licensed under GPL-3.0.
+
+Files copied or adapted (package com.sukisu.nova.ui):
+- UiMode.kt
+- theme/Theme.kt, MaterialTheme.kt, MiuixTheme.kt, ThemeExt.kt, Colors.kt, Shape.kt, Type.kt
+- component/splash/SplashScreen.kt
+- component/miuix/AppCard.kt, AppScaffold.kt
+- component/FloatingBottomBar.kt
+- component/miuix/animation/DampedDragAnimation.kt, InteractiveHighlight.kt
+- component/miuix/modifier/DragGestureInspector.kt
+- component/TopBarVeil.kt
+- component/statustag/StatusTag*.kt
+- component/material/SegmentedList.kt, ExpressiveScaffold.kt, ExpressiveSwitch.kt,
+  TonalCard.kt, ExpressiveMenu.kt, ExpressiveDialog.kt
+- util/BlurExt.kt
+- component/liquid/CombinedBackdrop.kt
+- component/liquid/Lens.kt, InnerShadow.kt, Vibrancy.kt
+
+Page layouts (hero status card, stat tiles, switch/preference rows, spec sheets,
+Miuix/Material top bars, bottom bars, settings list) are adapted from SukiSU-Nova's
+HomeMiuix/HomeMaterial, SettingsMiuix/SettingsMaterial and BottomBarMiuix/BottomBarMaterial.
+
+The KernelSU/root-manager features and screens were removed; ADB Link is an
+LSPosed module for managing Android's wireless debugging / ADB server.
+
+Icon vector drawables in app/src/main/res/drawable/ic_*.xml are converted from
+@material-design-icons/svg (Apache-2.0, https://www.npmjs.com/package/@material-design-icons/svg).
